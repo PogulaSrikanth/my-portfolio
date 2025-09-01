@@ -1,0 +1,117 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: navajowhite;
+      color : #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      border-bottom: 4px solid #ffb347;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3em;
+      margin: 10px 0;
+      color: #ffb347;
+      text-shadow: 2px 2px #333;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ff6347;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+      text-align: left;
+      align-items: flex-start;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    nav ul li a:hover {
+      color: #ff0022;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* All headings same color as Projects heading */
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #8a2be2;  /* BlueViolet */
+      border-bottom: 3px solid #8a2be2;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .skills-list, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    
+    .skill, .project, .education-item {
+      background: pink;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .skill:hover, .project:hover, .education-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .education-item {
+      margin-bottom: 15px;
+    }
+    .s1{
+        background-color: bisque;
+    }
+
+    footer {
+      text-align: center;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      padding: 15px 0;
+      margin-top: 20px;
+      border-top: 4px solid #ffb347;
+    }
+
+    a {
+      color: #ff6347;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  
